@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio-Webseite von Lovis Lion Winterhofen." />
+  <title>Lovis Lion Winterhofen | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top">Lovis</a>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <a href="#about">Über mich</a>
+      <a href="#skills">Informatikkenntnisse</a>
+      <a href="#journey">Schulische Ausbildung</a>
+      <a href="#contact">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero__textblock">
+        <p class="tagline">Informatikmittelschule Baden · Web & Software</p>
+        <h1>Lovis Lion<br>Winterhofen</h1>
+        <p class="lead">
+          Ich interessiere mich für Webentwicklung, Programmierung und technische Systeme.
+          Mir gefällt es, wenn eine Webseite klar aussieht, gut funktioniert und nicht unnötig kompliziert ist.
+        </p>
+        <div class="hero__links">
+        </div>
+      </div>
+
+      <figure class="portrait-card">
+        <img src="assets/lovis.jpg" alt="Porträt von Lovis Lion Winterhofen">
+        <figcaption>IMS Baden · 2024–2027</figcaption>
+      </figure>
+    </section>
+
+    <section id="about" class="section split-section">
+      <div>
+        <h2>Über mich</h2>
+      </div>
+      <div class="content-card">
+        <p>
+          Ich bin Informatikmittelschüler in Baden und baue gerne Webseiten und kleine technische Projekte.
+          Besonders spannend finde ich die Kombination aus sauberem Code, logischem Denken und einem einfachen Design.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-title-row">
+        <h2>Informatikkenntnisse</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article><span>C#</span><small>Module 319, 320</small></article>
+        <article><span>HTML</span><small>Module 293, 294, 295</small></article>
+        <article><span>CSS</span><small>Module 293, 294, 295</small></article>
+        <article><span>JavaScript</span><small>Modul 295</small></article>
+        <article><span>PowerShell</span><small>Modul 122</small></article>
+        <article><span>Docker</span><small>Modul 347</small></article>
+        <article><span>SQL / NoSQL</span><small>Module 106, 164, 165</small></article>
+        <article><span>EDV</span><small>Module 162, 431</small></article>
+      </div>
+    </section>
+
+    <section id="journey" class="section split-section">
+      <div>
+        <h2>Schulische Ausbildung</h2>
+      </div>
+      <div class="timeline">
+        <article>
+          <time>2015 – 2021</time>
+          <h3>Primarschule Brugg</h3>
+        </article>
+        <article>
+          <time>2021 – 2024</time>
+          <h3>Bezirksschule Brugg</h3>
+        </article>
+        <article class="current">
+          <time>2024 – 2027</time>
+          <h3>Informatikmittelschule Baden</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title-row">
+        <h2>Sprachen & Hobbys</h2>
+      </div>
+
+      <div class="two-columns">
+        <div class="content-card">
+          <h3>Sprachen</h3>
+          <ul class="clean-list">
+            <li><span>Deutsch</span><strong>Muttersprache</strong></li>
+            <li><span>Englisch</span><strong>C1</strong></li>
+            <li><span>Französisch</span><strong>B1</strong></li>
+            <li><span>Spanisch</span><strong>Grundlagen</strong></li>
+          </ul>
+        </div>
+        <div class="content-card">
+          <h3>Hobbys</h3>
+          <p>Velofahren, Joggen, Fitness und Gaming.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <h2>Kontakt</h2>
+      <div class="contact-links">
+        <a class="button button--dark" href="mailto:lovis.winterhofen@gmail.com">E-Mail schreiben</a>
+        <a class="button" href="https://linkedin.com/in/lovis-lion-winterhofen-2144a0413" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="button" href="https://github.com/LovisWinterhofen" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> Lovis Lion Winterhofen</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
